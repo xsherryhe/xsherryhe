@@ -7,10 +7,6 @@
 - Projects that I'm currently working on:
   - [An educational course-hosting website](https://github.com/xsherryhe/matter-of-course)
   - [A smart thesaurus app](https://github.com/xsherryhe/smart-synonyms)
-- I'm **actively looking to collaborate**! [Get in touch](mailto:xsherryhe.dev@gmail.com) if you:
-  - Are looking for contributors for your project
-  - Have an idea, suggestion, or bug fix for one of my projects
-- [📘 Check out my portfolio](https://xsherryhe.github.io/)
 
 <div align="center">
 <a href="https://git.io/streak-stats"><img src="https://github-readme-streak-stats.herokuapp.com?user=xsherryhe&theme=rose-pine&background=EFEFEF&stroke=CAEBF2&ring=666666&border=CAEBF2&currStreakNum=FF3B3F&fire=FF3B3F&sideNums=FF3B3F&currStreakLabel=FF3B3F&sideLabels=FF3B3F&dates=666666" alt="GitHub Streak"></a>
